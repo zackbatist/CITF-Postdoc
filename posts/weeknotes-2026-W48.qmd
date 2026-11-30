@@ -1,0 +1,13 @@
+---
+title: Week notes (2026-W48)
+date: 2026-11-27
+date-modified: today
+categories:
+  - week notes
+---
+
+- Met with Ian to discuss the strategy for identifying and testing models for citf-emails
+- Finalized the rds-review query and obtained PRESS certification
+- Drafted the metascience conference abstract for the emails paper
+- Continued working on the abstract for the metascience panel
+- Brainstorming a paper for AAAI on qc-atelier
