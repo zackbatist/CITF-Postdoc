@@ -1,0 +1,14 @@
+---
+title: Week notes (2026-W49)
+date: 2026-12-04
+date-modified: today
+categories:
+  - week notes
+---
+
+- Submitted abstract for Metascience 2027 paper
+- Submitted abstract for Metascience 2027 panel
+- Worked on the JMIR manuscript, especially the methods section
+- Some minor revisions to the RDS-Review 00_search-development, which required Clarivate Expanded API
+- Cleaned up the emails analysis 00_search-development section
+- Initiated work on emails analysis 01_search
