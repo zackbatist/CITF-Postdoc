@@ -1,0 +1,11 @@
+---
+title: Week notes (2026-W50)
+date: 2026-12-11
+date-modified: today
+categories:
+  - week notes
+---
+
+- On pseudo-vacation in Japan
+- A bit on the JMIR
+- Started work on abstracts for the Canadian Open Data Summit
