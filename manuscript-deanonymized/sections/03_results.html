@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>results – CITF-Postdoc</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../assets/resources/favicon.ico" rel="icon">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-065a5179aebd64318d7ea99d77b64a9e.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-969ddfa49e00a70eb3423444dbc81f6c.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-065a5179aebd64318d7ea99d77b64a9e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-24d53e599ccebd0c929ce112e888a600.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-62060af5809f81ebdb5424225cbf16f3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-24d53e599ccebd0c929ce112e888a600.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script>
+/*
+ * inline-code-interactions.html
+ *
+ * Loaded via _quarto.yml > format > html > include-in-header.
+ * Runs on DOMContentLoaded and does two things:
+ *
+ * 1. CODE BLOCK LANGUAGE BADGES
+ *    Quarto 1.8 places the language identifier on the inner <code> element
+ *    (e.g. class="sourceCode yaml") rather than on the outer div.sourceCode,
+ *    so CSS class selectors like div.sourceCode.yaml never match. This script
+ *    reads the language from the inner element, copies it as a class onto the
+ *    outer div (enabling the CSS accent colour rules in styles.css), and
+ *    prepends a visible <span class="code-lang-badge"> label inside the block.
+ *
+ * 2. COPYABLE INLINE CODE
+ *    Two inline code styles are available in .qmd files via Quarto span syntax:
+ *      [`text`]{.inline-code-light}  — pill shape, lighter visual weight
+ *      [`text`]{.inline-code-heavy}  — box shape, heavier visual weight
+ *    Both are styled in styles.css. This script makes them clickable: clicking
+ *    copies the element's text to the clipboard and briefly adds the .copied
+ *    class, which triggers the bounce animation defined in styles.css.
+ */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  // 1. Code block language badges ───────────────────────────────────────────
+  //
+  // For each div.sourceCode, find the inner <code> element, extract the
+  // language class, add it to the outer div, then prepend a badge element.
+  // Styled by .code-lang-badge in styles.css.
+
+  document.querySelectorAll("div.sourceCode").forEach(function (div) {
+    var codeEl = div.querySelector("pre > code[class]");
+    if (!codeEl) return;
+
+    var lang = null;
+    codeEl.classList.forEach(function (cls) {
+      if (cls !== "sourceCode") lang = cls;
+    });
+    if (!lang) return;
+
+    div.classList.add(lang);
+
+    var badge = document.createElement("span");
+    badge.className = "code-lang-badge";
+    badge.textContent = lang;
+    div.insertBefore(badge, div.firstChild);
+  });
+
+  // 2. Copyable inline code ─────────────────────────────────────────────────
+  //
+  // Attach click handlers to both inline code styles. On click, copy the
+  // element's text content to the clipboard, then add .copied to trigger
+  // the CSS bounce animation. Remove .copied once the animation ends.
+
+  var selector = [
+    "code.inline-code-light", "span.inline-code-light",
+    "code.inline-code-heavy", "span.inline-code-heavy"
+  ].join(", ");
+
+  document.querySelectorAll(selector).forEach(function (el) {
+    el.addEventListener("click", function () {
+      var text = (el.querySelector("code") || el).innerText.trim();
+      navigator.clipboard.writeText(text).then(function () {
+        el.classList.add("copied");
+        el.addEventListener("animationend", function handler() {
+          el.classList.remove("copied");
+          el.removeEventListener("animationend", handler);
+        });
+      });
+    });
+  });
+
+
+});
+</script>
+
+
+<link rel="stylesheet" href="../../assets/styles/styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-center sidebar-header">
+      <a href="../../index.html" class="sidebar-logo-link">
+      <img src="../../assets/resources/logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../../assets/resources/logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CITF-Postdoc</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../research-protocol.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Research Protocol</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Supplementary</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../theoretical-framework.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Theoretical Framework</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../ethics-protocol.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Ethics Protocol</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../interview-protocol.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Interview Protocol</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../data-management.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Data Management</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../qda-protocol.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Qualitaive Data Analysis Protocol</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../notes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Notes</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../posts.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Blog</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://github.com/zackbatist/CITF-Postdoc" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">GitHub</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../assets/resources/CITF-Postdoc.bib" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bib</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../posts.xml" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">RSS</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#results" id="toc-results" class="nav-link active" data-scroll-target="#results">Results</a>
+  <ul class="collapse">
+  <li><a href="#leadership-ran-through-personal-relationships" id="toc-leadership-ran-through-personal-relationships" class="nav-link" data-scroll-target="#leadership-ran-through-personal-relationships">Leadership Ran Through Personal Relationships</a></li>
+  <li><a href="#special-circumstances-and-trust-lowered-barriers" id="toc-special-circumstances-and-trust-lowered-barriers" class="nav-link" data-scroll-target="#special-circumstances-and-trust-lowered-barriers">Special Circumstances and Trust Lowered Barriers</a></li>
+  <li><a href="#existing-communities-brought-goals-of-their-own" id="toc-existing-communities-brought-goals-of-their-own" class="nav-link" data-scroll-target="#existing-communities-brought-goals-of-their-own">Existing Communities Brought Goals of Their Own</a></li>
+  <li><a href="#priorities-diverged-where-objectives-stayed-unclear" id="toc-priorities-diverged-where-objectives-stayed-unclear" class="nav-link" data-scroll-target="#priorities-diverged-where-objectives-stayed-unclear">Priorities Diverged Where Objectives Stayed Unclear</a></li>
+  <li><a href="#core-data-elements-gave-temporary-stability" id="toc-core-data-elements-gave-temporary-stability" class="nav-link" data-scroll-target="#core-data-elements-gave-temporary-stability">Core Data Elements Gave Temporary Stability</a></li>
+  <li><a href="#formal-instruments-arrived-before-contributors-could-absorb-them" id="toc-formal-instruments-arrived-before-contributors-could-absorb-them" class="nav-link" data-scroll-target="#formal-instruments-arrived-before-contributors-could-absorb-them">Formal Instruments Arrived Before Contributors Could Absorb Them</a></li>
+  <li><a href="#existing-governance-frameworks-resisted-the-pooled-model" id="toc-existing-governance-frameworks-resisted-the-pooled-model" class="nav-link" data-scroll-target="#existing-governance-frameworks-resisted-the-pooled-model">Existing Governance Frameworks Resisted the Pooled Model</a></li>
+  <li><a href="#coordination-became-a-separate-layer-of-work" id="toc-coordination-became-a-separate-layer-of-work" class="nav-link" data-scroll-target="#coordination-became-a-separate-layer-of-work">Coordination Became a Separate Layer of Work</a></li>
+  <li><a href="#generic-messages-gave-way-to-personal-contact" id="toc-generic-messages-gave-way-to-personal-contact" class="nav-link" data-scroll-target="#generic-messages-gave-way-to-personal-contact">Generic Messages Gave Way to Personal Contact</a></li>
+  <li><a href="#personalized-communication-remained-extractive" id="toc-personalized-communication-remained-extractive" class="nav-link" data-scroll-target="#personalized-communication-remained-extractive">Personalized Communication Remained Extractive</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/zackbatist/CITF-Postdoc/blob/main/manuscript-deanonymized/sections/03_results.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+
+
+
+
+
+<section id="results" class="level1">
+<h1>Results</h1>
+<p>The CITF Databank asked more than one hundred funded studies, each with its own commitments, to contribute data to a common resource. Interviews focused on locating factors that supported and inhibited the alignment of goals that made this endeavour possible. The first four sections describe how alignment originated. The next three describe the instruments that the CITF Databank used to operationalize those alignments. The last three describe the coordination work that renewed the alignment and the communication that carried it. Overall, the accounts depict a harmonization of people and goals, which were stabilized using formal instruments for a time, and which coordination labour renewed through sustained communication.</p>
+<section id="leadership-ran-through-personal-relationships" class="level2">
+<h2 class="anchored" data-anchor-id="leadership-ran-through-personal-relationships">Leadership Ran Through Personal Relationships</h2>
+<p>Bruce traced the first contacts to the leaders’ own networks.</p>
+<blockquote class="blockquote">
+<p>Most of it was by people networking. We had a large leadership group. […] Tim has an amazing big picture view of the world, and is also very connected. David Naylor is one of the most connected people in Canada in science, and Kate was very connected, especially in women’s health and HIV. So all of them had their strengths. A lot of the initial contacts was Kate, David, and Tim going out and rallying their personal networks. This is how we got someone like Gina Ogilvie. […] Everybody had their own personal networks put on speed dial to start this process. (Bruce)<a href="#sec-A1">A1</a></p>
+</blockquote>
+<p>Bruce describes leadership in terms of connectivity.<a href="#sec-B1">B1</a> The leaders matter in this account because of whom they could call, and the leadership group carried those relationships into the researchers’ own fields. The personal networks seeded the initiative without bounding it, since Bruce adds that the later calls for research drew in applicants from outside the established professional networks as well.<a href="#sec-A1">A1</a> Tim, asked who had played a pivotal role early on, answered by naming groups relating to senior leaders.<a href="#sec-A2">A2</a>,<a href="#sec-B2">B2</a> Where Bruce names the qualities of particular leaders, Tim names the structure around them. Both accounts treat cooperation as something cultivated by good leaders.</p>
+<p>The same reliance on relationships shaped how leaders asked for data.</p>
+<blockquote class="blockquote">
+<p>The nice part was that I reached out to [the] large groups that we met with frequently through our working groups, and said, okay, you obviously are going to publish your data, but if you send us your data, we will put together a paper that we will all be very, very proud of. There was nobody who said, that’s not a good idea. Everybody said, what a phenomenal idea. (Bruce)<a href="#sec-A3">A3</a></p>
+</blockquote>
+<p>The request reached these communities through working groups where they already met regularly, so it came from a familiar source, and included the potential to produce a productive co-authored outcome. <!-- I read such offers as invitations to a joint project, which spared the contributing groups from sacrificing something for the initiative.[B3](#sec-B3) --> It was also made clear that the leaders who proposed the joint project would do most of the work on it, which encouraged the partners to agree.<a href="#sec-A3">A3</a></p>
+<p>Decisions in these accounts rest with people who can say yes. Bruce explained the initiative’s uneven success with institutional counterparts in these terms.</p>
+<blockquote class="blockquote">
+<p>I think that’s why Tim was so successful, because he has this knack of picking out the right people and being able to interact. I think one of the reasons perhaps that we weren’t as successful with StatsCan is it’s a machine. It’s not a person. […] The decisions made by CBS was made by a couple of people. StatsCan is a government organization. […] Every meeting would have like 30 people and they’d introduce the, I’m in charge of the filing cabinet on the left and I’m in charge of the computer on the right. (Bruce)<a href="#sec-A4">A4</a></p>
+</blockquote>
+<p>Bruce contrasts a counterpart that decides through a smaller and casual group of people with one that decides through a formal deliberative process comprising many people with their own narrow focus. A leader’s knack for picking out the right people has no singular point of application in the second case. The alignment that succeeded with the first counterpart was supported by the capability to engage on a personal level with the people at the other end of the line.<a href="#sec-B4">B4</a></p>
+</section>
+<section id="special-circumstances-and-trust-lowered-barriers" class="level2">
+<h2 class="anchored" data-anchor-id="special-circumstances-and-trust-lowered-barriers">Special Circumstances and Trust Lowered Barriers</h2>
+<p>Participants credited the pandemic for a degree of cooperation they had not seen elsewhere.</p>
+<blockquote class="blockquote">
+<p>I think that the most important factor had to be the circumstances, the special circumstances. Being part of various research projects [and] consortia over the years, I’ve never seen as much cooperation as during the pandemic. Because we knew this was different and we knew that this was an opportunity that doesn’t, thank God, come around so often. I know that if we tried to do the same thing today, it would take longer and be slower and there’d be more dissenters. […] However, I must say that if somebody has a very good idea and engages individuals who are like-minded, you can accomplish the same thing. […] If you have built trust, and engage people properly, then your working relationship can really be fertile. (Bruce)<a href="#sec-A5">A5</a></p>
+</blockquote>
+<p>Bruce gives two sources of cooperation. The pandemic supplied a shared understanding that the moment was unusual, and Bruce expects the same effort would run slower and meet more dissent if it were to occur under more ordinary circumstances. The other source of cooperation is trust, which Bruce describes as available outside of emergency contexts among those who already operate in as like-minded peers.<a href="#sec-B5">B5</a> For example, Bruce recalled how they worked on a later grant application that Marc-André Langlois had organized around people he enjoyed working with.<a href="#sec-A5">A5</a></p>
+<p>Tim named the goal that gave the circumstances their force as a factor that lowered barriers to cooperative work.</p>
+<blockquote class="blockquote">
+<p>I think people recognized that there was value in a bigger picture, and that these partial pieces of data could be put together and help inform a bigger assessment of what was going on. […] I think everybody realized that nobody had a definitive dataset on tracking sero-surveillance for the population as a whole. So I think we had a lot of good will on that front. (Tim)<a href="#sec-A6">A6</a></p>
+</blockquote>
+<p>Tim places the willingness to share in a recognition that partial pieces of data could combine into a broader initiative that no single study could pursue on its own. Both Bruce and Tim describe the recognition as already present. Although this “bugger picture” perspective was said to be held by specific individuals or projects, no interviewee explained how they came to obtain this unique perspective.<a href="#sec-B6">B6</a></p>
+</section>
+<section id="existing-communities-brought-goals-of-their-own" class="level2">
+<h2 class="anchored" data-anchor-id="existing-communities-brought-goals-of-their-own">Existing Communities Brought Goals of Their Own</h2>
+<p>Where a community already existed, goals aligned with little effort. Olivia explained why one network of study teams pooled with ease.</p>
+<blockquote class="blockquote">
+<p>I think they were all kind of cohort studies. So maybe it would have been easy. They all sort of had a common goal and they were distributed across Canada with similar objectives. […] So bringing them together was kind of a no brainer. They could get this pan-Canadian snapshot of what was going on in [paediatrics]. […] I also think the leadership and motivation probably would have been different because Bruce was leading that network. He already knew all of those people from his previous research. (Olivia)<a href="#sec-A7">A7</a></p>
+</blockquote>
+<p>Olivia explains the pooling through similarity and through leadership. The studies were comparable cohorts with similar objectives, and pooling them yielded a pan-Canadian snapshot. The network also had a lead who already knew its members. The goals existed before the CITF Databank asked for anything, and the request to pool met them where they were.<a href="#sec-B7">B7</a></p>
+<p>Networks formed for other purposes lacked this footing.</p>
+<blockquote class="blockquote">
+<p>They were not super well integrated into what they were doing, which was very much get their studies up and running. There were efforts to make sure that the core data elements were connected. But again, there was not a whole lot of talk when those networks were formed about data sharing. It was, again, kind of an afterthought. (Olivia)<a href="#sec-A8">A8</a></p>
+</blockquote>
+<p>Olivia describes groups that “weren’t networked around a project” and were “just coming together to talk about their issues.”<a href="#sec-A9">A9</a> Data sharing arrived in these networks after their formation, and core data elements held little relevance for them as networks because nothing in their shared work required common data. The CITF Databank found no equivalent point of contact in them.</p>
+<p>The paediatrics network arrived late, and Olivia reads that as an advantage.</p>
+<blockquote class="blockquote">
+<p>So I think the paediatrics one, for example, that came in at the end. So I think there was probably more effort to connect with them just because so much learning had happened that the team knew, oh, we got to get in early for these guys. And we just had done a new set of core data elements. […] I don’t think the data team ever went to present at one of their meetings to say, this is what you can anticipate. If I was doing this now, I would propose a lot more strategies to have it completely integrated instead of having it a little bit siloed. (Olivia)<a href="#sec-A8">A8</a>,<a href="#sec-A9">A9</a></p>
+</blockquote>
+<p>By the time the paediatrics network joined, the team had learned from earlier groups and had a new set of core data elements ready. The network reviewed those elements and joined as an invested group. At the same time, Olivia still describes the connection as a little bit siloed. The paediatrics network aligned with the CITF Databank’s goals because it already held goals of its own that pooling served.<a href="#sec-B8">B8</a>,<a href="#sec-B9">B9</a> Networks organized around other purposes offered no equivalent.</p>
+</section>
+<section id="priorities-diverged-where-objectives-stayed-unclear" class="level2">
+<h2 class="anchored" data-anchor-id="priorities-diverged-where-objectives-stayed-unclear">Priorities Diverged Where Objectives Stayed Unclear</h2>
+<p>The funding agreement gave the CITF Databank its first lever with study teams. David recalled how far the lever reached.</p>
+<blockquote class="blockquote">
+<p>I mean, it was literally in the funding agreement that people would share data, but not everybody did. In some cases it required a lot of pursuit, follow-ups, reminders from multiple levels. […] Just to be clear, some of the PIs were totally positive. I’m not suggesting it was all negative, but it was a bit of a tail of the distribution, if you will, where we kind of had to hound people a little bit, and remind them and work with them. And in some cases actually work with their REBs as well. (David)<a href="#sec-A10">A10</a></p>
+</blockquote>
+<p>The funding agreement wrote sharing into its terms, and the agreement alone moved some teams and left others where they were. David identified the teams that needed to be pursued to fulfill their obligations as less common than those that did readily comply.</p>
+<p>The pursuit took the form of numerous reminders from various members of the core team. Tanya acknowledged the likely perspective of the recipient of these reminders.</p>
+<blockquote class="blockquote">
+<p>We are asking a lot, or we rely on the work of other people, whether it be contracts officers or study personnel, to be able to get the data into the data bank. And we are by no means their top priority. […] It’s sending people reminders without having much leverage. […] It’s often asking for things that I feel people are not particularly motivated to give us. (Tanya)<a href="#sec-A11">A11</a></p>
+</blockquote>
+<p>Tanya describes a request that competes with the work of everyone it reaches. Each reminder asks for something the recipient has little reason to prioritize, and the CITF Databank has little leverage to change that.<a href="#sec-B10">B10</a> Tanya adds that the studies still outstanding were among the least motivated to share, while the enthusiastic ones had already delivered very early on.<a href="#sec-A12">A12</a> Bruce summarizes the work necessary to obtain data from those projects that lagged behind as “a little bit of coercion, but a lot of handholding and promises.”<a href="#sec-A13">A13</a>,<a href="#sec-B11">B11</a></p>
+<p>David named unclear objectives as the source of the gap.</p>
+<blockquote class="blockquote">
+<p>I think if I had to go back and think about how I would do things differently, it kind of goes back more to the raison d’être of what we were doing and having greater clarity about what type of data we needed for different purposes and what were the sort of value propositions or rationale for sharing different types of data with different people. (David)<a href="#sec-A10">A10</a></p>
+</blockquote>
+<p>In retrospect, David would have spent more effort earlier on communicating what the data were for and what contributors gained from sharing them. The funding agreement stated the requirement and left the reasons for it open for each kind of contributor.<a href="#sec-B12">B12</a> Olivia reached a similar view:</p>
+<blockquote class="blockquote">
+<p>[M]aybe we could have been a bit clearer or more forceful […] about the expectation to PIs, but that information needed to get down to the PIs. It wasn’t so much the leadership that needed to know about it. […] They were kept informed whether they were paying attention or not, I don’t know. But I feel like […] maybe we could have alleviated some of those growing pains if we’d been clearer with people sooner. (Olivia)<a href="#sec-A14">A14</a></p>
+</blockquote>
+<p>Olivia identifies the problem as a lack of meaningful communication conveyed to principal investigators that hooks them as interested parties. Although study leaders received regular updates concerning the status of work, alignment requires that the collective goals be more meaningfully instilled throughout the group. A one-way status update is easy to ignore if the recipient is not invested in the outcome.<a href="#sec-B13">B13</a>,<a href="#sec-B14">B14</a></p>
+<p>Goals in this material live in people, so every change of people reopens the work of passing the goals on. Sadun describes how a principal investigator may sign a data sharing agreement, and how the work may then be carried out by other people who turn over throughout the span of a project. Those people must be trained fresh each time, including an understanding of the goals that motivate the work.<a href="#sec-A15">A15</a>,<a href="#sec-B15">B15</a></p>
+<p>In these accounts alignment of goals travelled through people. Where contact was close and teams held the same goals, data arrived with little friction. Where either was missing, the CITF Databank’s staff supplied the contact through repeated reminders and communication with their work teams.</p>
+</section>
+<section id="core-data-elements-gave-temporary-stability" class="level2">
+<h2 class="anchored" data-anchor-id="core-data-elements-gave-temporary-stability">Core Data Elements Gave Temporary Stability</h2>
+<p>The core data elements were the CITF Databank’s first formal instrument, a list of the variables that each study would contribute. Olivia described how the list changed.</p>
+<blockquote class="blockquote">
+<p>[T]here was the core data elements that were drafted right at the beginning […], there was an Excel spreadsheet with a draft that some people had made some comments in. So there was definitely an evolution of the core data elements, […] obviously to reflect what we understood the evolving need to be. […] It got more and more nuanced as the studies got more nuanced. […] For example, you needed a paediatrics set of core data elements to be added. And then there was the vaccine that came in, so we needed the post vaccine one to understand the data around the vaccines. So that evolved over time with more input and more attention. (Olivia)<a href="#sec-A16">A16</a></p>
+</blockquote>
+<p>Olivia describes a set that grew. The first draft was a spreadsheet that colleagues annotated, and each new kind of study or question called for another set, one for paediatrics and one for vaccination. Each set formalized what the CITF Databank needed to know at that point, and the next set revised it as the studies became more nuanced. Olivia credits the evolution to “more input and more attention.”</p>
+<p>I read the core data elements as a temporary moment of stability. They attached the studies, which kept moving, to the larger structure of the CITF Databank, much as a hinge attaches a door to a frame.<a href="#sec-B16">B16</a> They stayed workable as people kept giving them input. Two participants describe the first set as the product of consultation. The Databank initiated it with advisors, and later sets, such as the one for vaccine-related data, drew on further input from colleagues.<a href="#sec-A17">A17</a>,<a href="#sec-A18">A18</a>,<a href="#sec-B17">B17</a></p>
+<p>Ahmed described standardization as the work of making each contribution arrive in the same form. They listed templates for collecting the core data elements, for the questions put to each study and for the data transfer email, along with trackers for the progress of data and of harmonization, and they gave the aim as standardizing the processes to reach the highest quality possible.<a href="#sec-A19">A19</a>,<a href="#sec-B18">B18</a> I read this as fitting each study’s own context into the cohesion of the core data elements. Olivia describes the core data elements as revised through input and attention, and Ahmed describes them as the standard that the templates apply. <!-- The interviews do not settle whether those who applied the templates saw the core data elements as provisional.[B16](#sec-B16) --></p>
+</section>
+<section id="formal-instruments-arrived-before-contributors-could-absorb-them" class="level2">
+<h2 class="anchored" data-anchor-id="formal-instruments-arrived-before-contributors-could-absorb-them">Formal Instruments Arrived Before Contributors Could Absorb Them</h2>
+<p>It was more laborious to enact the core data elements in studies that were already underway prior to their introduction. Olivia explained how the effort differed with the timing of a study.</p>
+<blockquote class="blockquote">
+<p>For some people they were starting fresh and they could just use the core data elements and it was fine. For other people, they were trying to add the core data elements into their own preexisting cohorts, amend their consent forms, which they may or may not have been motivated to do. I don’t know. It depended, I think. […] I think in general, everybody really wanted to help. It was just how much bandwidth they had and how closely they read or […] what they understood. (Olivia)<a href="#sec-A20">A20</a></p>
+</blockquote>
+<p>Olivia sorts contributors by timing. A study that began collecting data with the core data elements already in place could adopt them without change. On the other hand, studies with a preexisting cohort had to decide whether the work was worth doing on top of actually modifying its datasets. Olivia recognized the goodwill of all participating actors, and identifies the capacity to enact necessary changes as the crucial factor that determined whether projects would adopt the core data elements. <!-- The interviews do not explain why integration took less effort in new studies, and I leave that question open as well.[B19](#sec-B19) --></p>
+<p>The consent form templates show the same pattern at a point where repair was no longer possible.</p>
+<blockquote class="blockquote">
+<p>[O]bviously the processes around data sharing became more formalized as we went. […] I guess we had documents on the website that were the template consent forms that people needed to use. And then the data sharing elements. So we said, make sure that you use these and make sure that you modify your consent forms appropriately. And then we realized that people weren’t necessarily doing that, probably just because they were too busy, or in a lot of cases, I think they thought they had the information in there, but it wasn’t actually sufficient for what we needed. So it was a bit of a misunderstanding that then only became apparent once it was too late because they couldn’t go back and re-consent, a lot of them. Some of them tried to, depending on the situation and how important the data was. (Olivia)<a href="#sec-A21">A21</a></p>
+</blockquote>
+<p>Olivia frames the failure to adopt standardized forms and core data elements as being due to people not wanting to re-do prior work. I read this as a consequence of how the instrument was designed to work; they were meant to be used prospectively, and teams struggled to apply them retroactively.<a href="#sec-B20">B20</a></p>
+<p>David located a related problem in the funding mandate that required studies to share.</p>
+<blockquote class="blockquote">
+<p>I think the mandate for data sharing was a bit of a, I don’t want to say not fully thought through, but I think it was there because somebody thought it was a good idea at some level, but it wasn’t really thought through in the sense of who’s sharing data for what purpose, and what’s the value in it for everybody. […] I do think this is an exceptional model in a sense that’s not very common, except for the NIH example, where you get money and the criteria of you getting the money is that you have to share the data in a sort of specific way. And then I think people know going in. This is the NIH. Everyone deals with the NIH. They set a policy, and they have a process for it. And people who do trials know that it’s coming. They probably got advance notice coming down the pipe, this is going to happen. In this case, it was very much a bit of the chaos of the pandemic, the funding went out, there’s something mentioned, but I don’t think people fully got it necessarily. (David)<a href="#sec-A22">A22</a></p>
+</blockquote>
+<p>David contrasts the CITF Databank’s mandate with a policy that sits inside an institution. Investigators who take grant money know when they apply that data-sharing is a condition, because the funder sets a policy, runs a process for it and gives notice. David describes the CITF Databank’s mandate as arriving in the disorder of the pandemic, with the purpose and the value to each contributor left open, so that people may not have fully registered it.</p>
+<p>I read the comparison as a point about instruments and institutions. A mandate aligns contributors when an institution has prepared them to expect it.<a href="#sec-B21">B21</a> The Databank wrote its mandate into funding agreements and had no comparable apparatus behind it. The core team was forced to remind each project about their obligations because projects did not internalize their obligations as a legitimate expectation that warranted further action.</p>
+<p>Data sharing agreements posed an additional challenge. Ahmed noted that late contributors sometimes waited on a signature or on their research ethics boards, and the delay did not always reflect reluctance. In their words, “maybe it’s just also because the data sharing agreement wasn’t signed. We’re waiting for things to be clarified with all the different research ethics boards and stuff like that.”<a href="#sec-A23">A23</a> Tanya added that the agreements generated a large volume of work, most of it for the contracts offices of McGill and other institutions, whose reduced staff and backlog held up the CITF Databank’s own work.<a href="#sec-A12">A12</a> Once signed, an agreement fixed the terms of an exchange. Getting it signed depended on offices with their own priorities and capacity, and on the follow-up that the next sections describe.</p>
+</section>
+<section id="existing-governance-frameworks-resisted-the-pooled-model" class="level2">
+<h2 class="anchored" data-anchor-id="existing-governance-frameworks-resisted-the-pooled-model">Existing Governance Frameworks Resisted the Pooled Model</h2>
+<p>The CITF Databank’s model asked each contributor to contribute its data to the collective endeavour. David defined the pooled model as “give us your data, we’re putting in one big data bank.”<a href="#sec-A24">A24</a> David reflected that this was an especially tough sell for networks with governance frameworks of their own.</p>
+<blockquote class="blockquote">
+<p>[In the paediatrics group] there was a bunch of investigators that clearly had worked together before. […] There was an antenatal network. […] They’d already worked together to do a number of multicenter studies. And some of them actually already had data sharing projects. […] And so we had big challenges with them because they had pre-existing governance frameworks that were not always compatible with ours. And would require some degree of change to their model to fit with ours, which they were often very reticent to do. Sometimes some of the sites would agree to share data, others wouldn’t. So it got kind of messy. […] They’re probably the hardest ones to work with. (David)<a href="#sec-A25">A25</a></p>
+</blockquote>
+<p>David contrasts two kinds of groups. First, informal networks such as the paediatrics group were comprised of investigators that had worked together before and its members were not bound by hard rules. On the other hand, networks that already ran formal data-sharing projects had established data governance frameworks that did not always align with the CITF Databank’s model. It seems that independence enables cooperation.<a href="#sec-B22">B22</a> The paediatrics group had no formal framework to defend, which left its members free to arrange an exchange that benefited each of its constituent members. This matches Olivia’s account of the same group in the section on existing communities. On the other hand, groups that had formalized their alignment earlier were already locked into their commitments.<a href="#sec-B23">B23</a></p>
+<blockquote class="blockquote">
+<p>I don’t mean because they were trying to be difficult. It’s just because we had an approach to data sharing that was really built on the assumption that we have individual studies that we could work with. And when we tried to envelop an existing network of some sort that already had a governance model, then it was hard to make them compatible. […] It was somewhat similar, too, with the big cohorts like CanPath and CLSA. They both had very strong governance models. The benefit of CLSA and CanPath is the same people that helped us work on our governance model help them. So they were just conceptually aligned. […] At the limit, some of them had governance models that just said the data cannot leave the [premises]. Period. (David)<a href="#sec-A25">A25</a></p>
+</blockquote>
+<p>David added that networks read the request differently from the way the CITF Databank meant it.</p>
+<blockquote class="blockquote">
+<p>I think the flip side of what I saw coming from them more was that they sort of thought they’d worked it out already for them. And here we are coming and saying we want to take all the data that they’re already quote unquote sharing, although many of them weren’t really sharing it. They were only sharing it amongst themselves with the PIs. And we’re trying to reshare it, right? So it kind of also was a bit of a loss of control, I think. […] These networks already have a plan for it, like what they’re going to do with it, how they’re going to, in some cases, monetize it or get more scientific value out of it. So I think they almost saw us as competitors or somebody that was trying to assert their authority in that space or even worse, just take their data and they weren’t quite sure what we were going to do with it. […] It was an N of one thing where you tried to work it through with each entity. […] I think there are different models for different types of entities. (David)<a href="#sec-A24">A24</a></p>
+</blockquote>
+<p>David describes networks that believed they had settled sharing among themselves and met a request to re-share what only members had seen. The request cost them control, and networks that planned to draw scientific or commercial value from their data saw the CITF Databank as a competitor, an authority in their space, or a taker with unknown purposes. I read the competitor framing as a relationship between peers who lack a common mission, the kind that a shared community of practice would supply.<a href="#sec-B25">B25</a> David’s remedy was negotiation, “an N of one thing” with each entity, and David says different kinds of entities call for different models.</p>
+<p>This corresponds with David’s recollection that the studies that aligned more easily did so because the same people had advised on the CITF Databank’s governance models, which ensured that, according to David, they would be “conceptually aligned.” Compatibility between instruments followed compatibility between the people who wrote them, which echoes what participants said about the relationships among leaders as the channels through which productive work occurred.</p>
+<hr>
+<p><mark>[Exclude the stuff below this line?]</mark></p>
+<p>Tim reported similar collisions on the part of large institutions.</p>
+<blockquote class="blockquote">
+<p>I think some institutions said that they didn’t trust data being analyzed independently outside of their own institutional purview. So when you put things into a big data pool, there’s a sense somehow that those data may not be treated in a way that the institution who generated the data either intended or is comfortable with. […] HEMA-Québec was one where they were very reluctant to have their data analyzed outside the HEMA-Québec structure because they didn’t want to compromise any of their relationships with their donors. […] We tried to take advantage of the CLSA, Canadian Longitudinal Study and Aging. I mean, [where] data protocols are so ossified with respect to their cohorts that forging any change in the sharing of the data arising from that is almost a non-starter. […] And that was perhaps not a function of their investigators per se, but rather the very strict data sharing protocols that they had identified with their cohorts that they felt could not in any way be violated. (Tim)<a href="#sec-A26">A26</a></p>
+</blockquote>
+<p>The instruments stabilized alignment within each community. Between communities, the CITF Databank had to build the alignment again, once per entity.</p>
+</section>
+<section id="coordination-became-a-separate-layer-of-work" class="level2">
+<h2 class="anchored" data-anchor-id="coordination-became-a-separate-layer-of-work">Coordination Became a Separate Layer of Work</h2>
+<p>Participants described the coordination of the CITF Databank as work with a shape of its own. David described hiring for initiative, because the early team was creating something and needed people who could take ownership of an area, and for flexibility, because no one’s job comprised a single task.<a href="#sec-A27">A27</a>,<a href="#sec-A28">A28</a>,<a href="#sec-B26">B26</a>,<a href="#sec-B27">B27</a> Tanya described how the work took its shape from the funder.</p>
+<blockquote class="blockquote">
+<p>There was a funding opportunity created for us, basically, but then we had to also submit a proposal showing that we had a good plan for it. And so in the grant proposal, we used the structure that the funding agency provided for us. And then after that, we started to think in a bit more detail about how to operationalize that. […] Some of the terminology that they used or the way they enumerated the different activities didn’t make total sense in terms of the way we actually, how [we] run things. And so we started to redefine that and we’ve just been trying to make that more and more well-defined. […] I think spent a lot of time over the last few years trying to fit processes in, or regular operations into a project framework. […] There’s been an evolution in how do we track our activities if we ever wanted to look back as sort of a check of, okay, what is the basis for this activity that we’re doing? How long did it take to do these things? It was sort of a typical cycle, doing this process for a study versus doing it for the 60 studies. (Tanya)<a href="#sec-A29">A29</a></p>
+</blockquote>
+<p>Tanya describes a structure that came from outside. The funder’s template enumerated the activities, and the team found that some of its terms did not match how the work ran. They redefined the activities and worked to fit regular operations into a project framework, so that they could look back and ask how long a typical cycle took for one study or for sixty. The framework turned work tasks into trackable units.<a href="#sec-B28">B28</a></p>
+<p>Tanya separated this work from the analysis it surrounded.</p>
+<blockquote class="blockquote">
+<p>I find it hard to switch between the two, which is like, if I’m ever feeling kind of anxious or frustrated with things, it’s usually in having to switch from one to the other or feeling like when I’m really in one, I’m neglecting the other. […] It’s a very different mindset. […] The data analysis or reviewing a large document is just, it’s very focused work. And when I’m anticipating answering emails or answering coworkers’ questions or doing some coordination, I find it hard to get into the very focused work. I don’t think it’s that way for everybody, but for me, one feels like a distraction. (Tanya)<a href="#sec-A30">A30</a></p>
+</blockquote>
+<p>Tanya separates two kinds of work by the state of mind each needs. Analysis and document review ask for sustained focus. Coordination means staying available to emails and coworkers’ questions, and the anticipation alone interrupts focus. I read this as coordination forming a layer of its own, extending beyond the research and carrying communicative demands that the research tasks lack.<a href="#sec-B29">B29</a> Tanya adds that they were still doing more coordination than they had expected and was often eager to return to analysis.<a href="#sec-A31">A31</a>,<a href="#sec-B30">B30</a></p>
+<p>Two readings of the coordination role pull against each other in these accounts. In one, the role is delegated work that carries a strategy into daily operations, and Tanya described delegating, coordinating meetings and looping colleagues into earlier email threads.<a href="#sec-A32">A32</a>,<a href="#sec-A33">A33</a>,<a href="#sec-A34">A34</a>,<a href="#sec-B31">B31</a> In the other, connecting people is itself a form of leadership, and Olivia described their role in terms of connecting the data team, the wider secretariat and the leaders, and keeping the team staffed so that someone could take over when another person left.<a href="#sec-A35">A35</a>,<a href="#sec-B32">B32</a> The interviews support both readings.<a href="#sec-B33">B33</a>,<a href="#sec-B34">B34</a></p>
+<p>The layer also faced outward. Olivia described how the CITF Databank kept PHAC, the agency that administered its funding, informed.</p>
+<blockquote class="blockquote">
+<p>[…] They were worried about the progression of studies and tracking the status of studies. So we developed this big Gantt chart that was every study. And then we were able to track what they were doing in terms of knowledge translation, what they were doing in terms of data sharing. […] If somebody came to them and said, we need data on [paediatrics], what can you give us? They could look at the Gantt chart and be like, okay, there’s these five studies and they’ve signed their DSA and their data is going to be […]. I think it reassured them and it helped them have transparency over what was going on in the portfolio, which otherwise was a bit of a black hole. […] I think it was just a lot of conversations. And a lot of very personal, like I said before, highly personalized interactions. (Olivia)<a href="#sec-A36">A36</a></p>
+</blockquote>
+<p>The chart reduced the portfolio to one row per study, and someone at the agency could answer a request by looking up which studies had signed their agreements. Olivia credits it with transparency over what had been “a bit of a black hole.” I read the chart as a procedural representation that fit decisions and actions into a workflow.<a href="#sec-B35">B35</a> Olivia ends by pointing to the conversations behind it. The chart made the portfolio legible, and the conversations kept the people on the other end aligned with what the rows said.</p>
+</section>
+<section id="generic-messages-gave-way-to-personal-contact" class="level2">
+<h2 class="anchored" data-anchor-id="generic-messages-gave-way-to-personal-contact">Generic Messages Gave Way to Personal Contact</h2>
+<p>Contact with study teams began with generic channels and moved toward individual attention. Olivia described the sequence.</p>
+<blockquote class="blockquote">
+<p>So there was also efforts to, we did some data sharing webinars, when I realized that there was a lot of confusion and a lot of people were asking questions. We decided to host some webinars where we asked people to join and then we would talk about what David would talk about, what the processes were and what was needed and whatnot. I think those were helpful. And then Tanya would email out to people generic messages saying this is what’s required. And if you need to set up a meeting, there’d be lots of meetings started to happen. But I think part of it was every study was so different. (Olivia)<a href="#sec-A37">A37</a></p>
+</blockquote>
+<p>Olivia describes two channels that reached many teams at once, webinars where David explained the processes and generic emails that stated what the CITF Databank required. At the same time, Olivia adds that as more principal investigators joined and the team began looking at the data, much of its effort went into working one-on-one with principal investigators so that their needs were met and they understood what they needed to do.<a href="#sec-A38">A38</a>,<a href="#sec-B37">B37</a></p>
+<blockquote class="blockquote">
+<p>And once the data started coming in and Ahmed was working to harmonize it and there was all that outreach, back and forth to try to get everything harmonized, I think it sort of revealed a whole other level of issues, some of which could be addressed and some of which probably couldn’t be addressed. But I think it was just a learning process about how to communicate with the PIs, or who to communicate with. Did they have a project manager that was more involved? It’s sort of finding the right person and then giving them their individual, customized support and trying to walk that line of not bothering them too much, but making sure that they really understood. (Olivia)<a href="#sec-A39">A39</a></p>
+</blockquote>
+<p>Olivia handled data management issues through as communication challenges.<a href="#sec-B38">B38</a> They first had to identify which person on a team to address, and then determine how to support that person individually without bothering them too much. I read this as the renewal of the alignment that the opening sections locate in people. Once the data showed where each team’s goals diverged from the CITF Databank’s, staff had to bring the goals into line again, team by team.</p>
+<p>Generic reminders were the default tool, and senior leaders were sometimes asked to intervene in cases where there was limited response. Tanya described how this escalation would occur.</p>
+<blockquote class="blockquote">
+<p>We just send a lot of reminders, and then when I or CITF staff doesn’t get a reply after several reminders, we usually ask a more senior professor to then send a reminder, and they often get a reply, but there’ve been a few who didn’t even reply to fairly senior professors. […] people who were generally very well respected […], so we didn’t want to ask too much of them, but definitely we did pull that card sometimes. (Tanya)<a href="#sec-A12">A12</a></p>
+</blockquote>
+<p>When several reminders went unanswered, staff asked a more senior professor to send the next one. The senior request often got a reply, with a few exceptions. Tanya describes spending the leaders’ standing sparingly, “pull[ing] that card” only sometimes. Olivia describes a similar process. Staff handled routine contact through generic messages and individual problems one to one, and problems that stayed sticky went up to David, who would write and usually set up a meeting. Asked about the balance between proceduralized instructions and personalized help, Olivia answered that the contact was highly personalized.<a href="#sec-A40">A40</a>,<a href="#sec-B39">B39</a></p>
+<p>I read this escalation as the point where personal contact is re-introduced to compensate for a de-personalized generic style of communication. It is easy for recipients to ignore a generic request that carries no personal motivation or intent, but reminder from a senior professor carries a relationship. Staff renewed the alignment by routing a request through someone the recipient had reason to care about.<a href="#sec-B40">B40</a></p>
+</section>
+<section id="personalized-communication-remained-extractive" class="level2">
+<h2 class="anchored" data-anchor-id="personalized-communication-remained-extractive">Personalized Communication Remained Extractive</h2>
+<p>Participants described this contact as considerate but also as directed toward an extractive end. Ahmed described how they approached study teams.</p>
+<blockquote class="blockquote">
+<p>I try to be kind, polite in my interactions, but also trying to be straightforward with what we need and direct and to the point with what we have. And I believe there was this also advice that I got that they already have a lot on their plates and a lot of them are putting a lot of effort in this research as well. So just not try to burden them so much with the requests, sometimes trying to space things out, just having some sort of, I sent this email now, I’ll wait for another two weeks to a month. […] Sometimes I realized, maybe I’m sending so many questions here. Maybe it’s a little bit too much to answer. Maybe I need to summarize this into a template, where they have this Excel file and just one column, and they just add the answers that they can. And then I’d be like, if possible, please add whatever you can. And if they don’t know the answer to something, there is no reprimand of any sort. So just trying to do my best to get as much data, after, of course, signing the data sharing agreements, as possible. (Ahmed)<a href="#sec-A41">A41</a></p>
+</blockquote>
+<p>Ahmed describes contact tailored to the recipient’s workload. They spaced requests weeks apart, shrank long lists of questions into more concise formats, invited partial answers, and avoided reprimand when a team could not answer. Each adjustment lowered the cost of replying. Ahmed made it clear that this was strategically directed toward the ultimate goal of obtaining as much data as possible.</p>
+<p>I read the care and the aim as compatible, and I do not read the care as insincere.<a href="#sec-B41">B41</a> The adjustments anticipate how a recipient will take a message and refine it to draw the response the sender wants.<a href="#sec-B42">B42</a> The logic that shaped the core data elements shows up again here. <mark>[Expand on this more, e.g.&nbsp;contraction and expansion of formal and informal bounding]</mark></p>
+<p>Ahmed also described preparing for the work by reading the literature and taking a course in immunology, so that they could understand researchers and “what we need and what we may not need” in the data.<a href="#sec-A42">A42</a>,<a href="#sec-B43">B43</a> Again, this was a sincere effort to understand the field, but with the ultimate goal of extracting as much information as possible.</p>
+<p>Olivia explained why the back-and-forth with study teams could not pass to someone without knowledge of the studies.</p>
+<blockquote class="blockquote">
+<p>It required very specific knowledge as well. […] Around their consent, often. Who their population was. And then sometimes they would be having questions for harmonization and whatnot that required an understanding of their study and what other parameters they had. And that back and forth, you couldn’t just outsource that, I don’t think. I don’t know. I’m sure there’s ways that you could automate it, but it would have been challenging under our constraints. (Olivia)<a href="#sec-A43">A43</a></p>
+</blockquote>
+<p>Olivia says the work needed knowledge of each study’s consent, population and measures, and that the CITF Databank could not simply outsource it. In the same answer, Olivia says a system could probably run it under other constraints. The pairing shows how the work looked from the CITF Databank’s side. Contact with a study team had inputs and outputs, which could, in principle, be automated.<a href="#sec-B44">B44</a> I read this as communication framed as a mechanism for extraction, a series of prompts and responses that resembles a flowchart, even where the exchange adapted to the individual team.<a href="#sec-B45">B45</a></p>
+<p>Sadun described the same orientation in harder terms. In earlier work in a smaller community, contacts and subjects had been clear and a short conversation sufficed. At the CITF Databank, large centres held many people whose research interests the staff did not know, so staff had to write documentation to explain what they needed.<a href="#sec-A15">A15</a> Sadun traced email threads to find who had said what and returned to earlier messages to point out what someone had promised and not delivered. I read the threads as receipts, a record of what each party owed.<a href="#sec-A44">A44</a>,<a href="#sec-B46">B46</a> Sadun also described sending protocol documents by email after two or three video meetings, and receiving large volumes of files with little attention to the protocol. Staff then selected the data they needed and asked again about what was missing.<a href="#sec-A45">A45</a>,<a href="#sec-B47">B47</a> For Sadun, written protocols did little alone, and it was necessary to directly engage and to ensure that the work was done effectively.<a href="#sec-B48">B48</a> The formal written mode, chosen for efficiency, took considerable effort to clarify and to document.<a href="#sec-B15">B15</a></p>
+<p>Tanya described the limits of the one channel they had. They were not closely involved in a network of infectious disease researchers in Canada through which a personal contact could unblock a request, and they did not meet researchers at conferences where an issue could come up informally. Email was the contact they had.<a href="#sec-A12">A12</a>,<a href="#sec-B49">B49</a> Staff who coordinated contact with study teams stood, in some cases, outside the communities whose alignment the opening sections describe. Their communication ran through email, reminders, templates and the standing of senior leaders.</p>
+<p>Across these accounts, coordination labour did the work of renewal. Staff built the layer of project management that kept the portfolio legible, replaced generic messages with contact tailored to each team and escalated to people whose relationships carried weight. The communication that did this work ran toward the arrival of data, in the words of the staff who practiced it and in the accounts of others. Formal instruments gave the alignment a form for a time, and the labour of renewing it fell to staff whose contact with study teams stayed oriented toward extraction.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/zackbatist\.info\/CITF-Postdoc\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://creativecommons.org/publicdomain/zero/1.0/">
+<p>CC0</p>
+</a>
+  </li>  
+</ul>
+    </div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/zackbatist/CITF-Postdoc/blob/main/manuscript-deanonymized/sections/03_results.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>This page is built with ❤️ and <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

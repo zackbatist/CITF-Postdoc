@@ -1,7 +1,32 @@
 [
   {
+    "listing": "/notes.html",
+    "items": [
+      "/notes/cataloguing.html",
+      "/notes/critical-research-about-harmonization.html",
+      "/notes/caqdas.html",
+      "/notes/coding-methods.html",
+      "/notes/maelstrom-readings.html",
+      "/notes/methodology-notes.html",
+      "/notes/potential-cases.html",
+      "/notes/situational-analysis.html",
+      "/notes/theoretical-sampling.html",
+      "/notes/theory-building.html",
+      "/notes/tricks-of-the-trade.html"
+    ]
+  },
+  {
     "listing": "/posts.html",
     "items": [
+      "/posts/weeknotes-2026-W52.html",
+      "/posts/weeknotes-2026-W51.html",
+      "/posts/weeknotes-2026-W50.html",
+      "/posts/weeknotes-2026-W49.html",
+      "/posts/weeknotes-2026-W48.html",
+      "/posts/weeknotes-2026-W47.html",
+      "/posts/weeknotes-2026-W46.html",
+      "/posts/weeknotes-2026-W45.html",
+      "/posts/weeknotes-2026-W44.html",
       "/posts/weeknotes-2026-W43.html",
       "/posts/weeknotes-2026-W42.html",
       "/posts/weeknotes-2026-W41.html",
@@ -93,22 +118,6 @@
       "/posts/weeknotes-2025-W03.html",
       "/posts/2024-12-09-first-team-meeting.html",
       "/posts/2024-12-09-hello-world.html"
-    ]
-  },
-  {
-    "listing": "/notes.html",
-    "items": [
-      "/notes/cataloguing.html",
-      "/notes/critical-research-about-harmonization.html",
-      "/notes/caqdas.html",
-      "/notes/coding-methods.html",
-      "/notes/maelstrom-readings.html",
-      "/notes/methodology-notes.html",
-      "/notes/potential-cases.html",
-      "/notes/situational-analysis.html",
-      "/notes/theoretical-sampling.html",
-      "/notes/theory-building.html",
-      "/notes/tricks-of-the-trade.html"
     ]
   }
 ]
