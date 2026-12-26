@@ -1,0 +1,9 @@
+---
+title: Week notes (2026-W52)
+date: 2026-12-25
+date-modified: today
+categories:
+  - week notes
+---
+
+- BibVik stuff and vacation :)
